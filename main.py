@@ -1,57 +1,23 @@
-ism = input("O'quvchining ismi: ")
-familiya = input("O'quvchining familiyasi: ")
-yosh = int(input("Maktab o'quvchisining yoshi: "))
+sonlar = [1, 2, 3]
+i = 0
 
-if yosh > 18:
-    print("Siz maktabni bitirgansiz.")
-elif yosh == 18:
-    print("11-sinfni bitirayapsiz.")
-elif yosh >= 7:
-    print("Siz maktab o'quvchisisiz.")
-else:
-    print("Siz hali maktab yoshiga yetmagansiz.")
+while i < 5:
+    sonlar.append(i + 4)
+    i += 1
 
-uzunlik = len(ism)
+print(sonlar)
 
-if uzunlik == 6:
-    print("Ismingiz 6 ta harfdan iborat.")
-elif uzunlik < 6:
-    print("Ismingiz qisqa.")
-else:
-    print("Ismingiz uzun.")
+juft_sonlar = []
 
-sinf = int(input("Nechanchi sinfda o'qiysiz: "))
+for x in sonlar:
+    if x % 2 == 0:
+        juft_sonlar.append(x)
 
-if sinf == 11:
-    print("Siz bitiruvchisiz.")
-elif sinf >= 1:
-    print("Siz maktabda o'qiysiz.")
-else:
-    print("Sinf xato kiritildi.")
+print("Juft sonlar:", juft_sonlar)
 
-fanlar = ["Matematika", "Ingliz tili"]
-yangi_fan = input("Yangi fan qo'shing: ")
-fanlar.append(yangi_fan)
+userlar = []
 
-print("Fanlar:", fanlar)
+for n in range(1, 4):
+    userlar.append(f"User {n}")
 
-baho = int(input("Oxirgi olgan bahoyingiz: "))
-
-if baho == 5:
-    print("A'lo baho!")
-elif baho == 4:
-    print("Yaxshi baho.")
-elif baho == 3:
-    print("Qoniqarli baho.")
-else:
-    print("Ko'proq harakat qiling.")
-
-maktab = input("Qaysi maktabda o'qiysiz: ")
-shahar = input("Qaysi shaharda yashaysiz: ")
-sevimli_fan = input("Sevimli faningiz: ")
-
-print("Ism:", ism)
-print("Familiya:", familiya)
-print("Maktab:", maktab)
-print("Shahar:", shahar)
-print("Sevimli fan:", sevimli_fan)
+print(userlar)
